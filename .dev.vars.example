@@ -1,0 +1,10 @@
+# 环境变量示例
+# 复制此文件为 .dev.vars 用于本地开发
+
+# 通义千问 API Key（必填）
+# 从阿里云百炼平台获取: https://bailian.console.aliyun.com/
+QWEN_API_KEY=sk-6244f82499ce4fc18d437c865c40ee1c
+
+# 其他配置（可选，默认值在 src/types.ts 中定义）
+# MAX_CONTEXT_TURNS=10
+# REQUEST_TIMEOUT=30000

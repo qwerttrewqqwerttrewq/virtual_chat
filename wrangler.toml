@@ -1,0 +1,16 @@
+name = "virtual-character-chat-api"
+main = "src/index.ts"
+compatibility_date = "2023-12-18"
+
+# Workers 日志
+[observability]
+enabled = true
+
+# 环境变量（使用 wrangler secret 设置）
+# QWEN_API_KEY = "your-api-key"
+
+# D1 数据库（用于持久化存储）
+[[d1_databases]]
+binding = "DB"
+database_name = "chat-db"
+database_id = "e77e2a20-bebf-41a2-b5c4-922cf72af7db"
